@@ -49,5 +49,7 @@ Für das deutsche Sprachpaket wäre das
 
 Anschließend einfach im Administrationsbereich die Sprache umstellen.
 
+Weitere Extensions findet ihr unter [Flarum > Extensions](https://discuss.flarum.org/t/extensions).
+
 ### Beta
 Bitte denkt dran, das Flarum noch in einer Beta ist und ihr auf dem Uberspace eine Übergangslösung mit MariaDB nutzt!
